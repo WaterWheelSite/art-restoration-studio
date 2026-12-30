@@ -1,0 +1,2260 @@
+{
+  "meta": {
+    "title": "Art Restoration Studio — The Paintings That Remember",
+    "slug": "art-restoration-studio",
+    "tagline": "Every painting holds a memory. Every colour hides a secret. And some memories are waiting to be painted back into existence.",
+    "schema_version": 1,
+    "generated_by": "tools/build_generated.py",
+    "source": "tools/spec_paintings.py",
+    "story_paintings": 24,
+    "marginalia": 4,
+    "chapters": 4,
+    "story_bays": 148,
+    "marginalia_bays": 24,
+    "sample_paintings": [
+      "LVL-01-01",
+      "LVL-01-02",
+      "LVL-01-04",
+      "LVL-02-01",
+      "LVL-02-06",
+      "LVL-03-01",
+      "LVL-03-04",
+      "LVL-04-06"
+    ]
+  },
+  "pigments": [
+    {
+      "id": "PIG-01",
+      "name": "Ultramarine",
+      "hex": "#2B4C9B",
+      "symbol": "square",
+      "desc": "deep cool blue glass bottle"
+    },
+    {
+      "id": "PIG-02",
+      "name": "Ochre",
+      "hex": "#D7A13B",
+      "symbol": "diamond",
+      "desc": "sunny golden-yellow glass bottle"
+    },
+    {
+      "id": "PIG-03",
+      "name": "Carmine",
+      "hex": "#B23A48",
+      "symbol": "circle",
+      "desc": "rich rose-red glass bottle"
+    },
+    {
+      "id": "PIG-04",
+      "name": "Bone White",
+      "hex": "#F2E8D5",
+      "symbol": "ring",
+      "desc": "warm ivory-white glass bottle"
+    },
+    {
+      "id": "PIG-05",
+      "name": "Lamp Black",
+      "hex": "#22252B",
+      "symbol": "triangle",
+      "desc": "soft charcoal-black glass bottle"
+    },
+    {
+      "id": "PIG-06",
+      "name": "Umber",
+      "hex": "#7A5236",
+      "symbol": "hexagon",
+      "desc": "earthy brown glass bottle"
+    }
+  ],
+  "hues": [
+    {
+      "id": "HUE-01",
+      "name": "Tide",
+      "base": [
+        "PIG-01",
+        "PIG-04"
+      ],
+      "ratio": "1:1",
+      "hex": "#2670A3",
+      "light": "#6FB3D6",
+      "deep": "#184B70",
+      "icon": "wave",
+      "pattern": "diagonal waves",
+      "recipe_text": "Ultramarine + Bone White"
+    },
+    {
+      "id": "HUE-02",
+      "name": "Sun",
+      "base": [
+        "PIG-02",
+        "PIG-04"
+      ],
+      "ratio": "2:1",
+      "hex": "#E3A72F",
+      "light": "#F7D774",
+      "deep": "#B8791A",
+      "icon": "sun",
+      "pattern": "rays",
+      "recipe_text": "Ochre + Bone White"
+    },
+    {
+      "id": "HUE-03",
+      "name": "Rose",
+      "base": [
+        "PIG-03",
+        "PIG-04"
+      ],
+      "ratio": "1:1",
+      "hex": "#B63F5C",
+      "light": "#E58A9E",
+      "deep": "#7E2A41",
+      "icon": "petal",
+      "pattern": "dots",
+      "recipe_text": "Carmine + Bone White"
+    },
+    {
+      "id": "HUE-04",
+      "name": "Leaf",
+      "base": [
+        "PIG-01",
+        "PIG-02"
+      ],
+      "ratio": "1:2",
+      "hex": "#5E9B52",
+      "light": "#9ACB7C",
+      "deep": "#3D6B39",
+      "icon": "leaf",
+      "pattern": "chevrons",
+      "recipe_text": "Ultramarine + Ochre"
+    },
+    {
+      "id": "HUE-05",
+      "name": "Violet",
+      "base": [
+        "PIG-01",
+        "PIG-03"
+      ],
+      "ratio": "1:1",
+      "hex": "#7656A6",
+      "light": "#B49BD4",
+      "deep": "#4E3775",
+      "icon": "star",
+      "pattern": "diamonds",
+      "recipe_text": "Ultramarine + Carmine"
+    },
+    {
+      "id": "HUE-06",
+      "name": "Dusk",
+      "base": [
+        "PIG-01",
+        "PIG-05"
+      ],
+      "ratio": "2:1",
+      "hex": "#3A4668",
+      "light": "#6E7CA3",
+      "deep": "#222B44",
+      "icon": "crescent",
+      "pattern": "horizontal lines",
+      "recipe_text": "Ultramarine + Lamp Black"
+    },
+    {
+      "id": "HUE-07",
+      "name": "Hearth",
+      "base": [
+        "PIG-06",
+        "PIG-04"
+      ],
+      "ratio": "1:1",
+      "hex": "#8F603E",
+      "light": "#C09269",
+      "deep": "#603F29",
+      "icon": "hearthstone",
+      "pattern": "crosshatch",
+      "recipe_text": "Umber + Bone White"
+    }
+  ],
+  "tones": [
+    {
+      "id": "TONE-01",
+      "name": "Pure",
+      "modifier": null,
+      "icon": "single ring",
+      "rule": "Use the two hue pigments only."
+    },
+    {
+      "id": "TONE-02",
+      "name": "Pale",
+      "modifier": "PIG-04",
+      "icon": "feather",
+      "rule": "Add one extra vial of Bone White as the third vial."
+    },
+    {
+      "id": "TONE-03",
+      "name": "Deep",
+      "modifier": "PIG-05",
+      "icon": "dark droplet",
+      "rule": "Add one extra vial of Lamp Black as the third vial."
+    }
+  ],
+  "weaves": [
+    {
+      "id": "WEAVE-01",
+      "name": "Linen",
+      "pattern": "plain over-under grid",
+      "icon": "square grid"
+    },
+    {
+      "id": "WEAVE-02",
+      "name": "Cross",
+      "pattern": "diagonal cross-hatch",
+      "icon": "X lattice"
+    },
+    {
+      "id": "WEAVE-03",
+      "name": "Herringbone",
+      "pattern": "zigzag V rows",
+      "icon": "chevron rows"
+    }
+  ],
+  "tools": [
+    {
+      "id": "TOOL-01",
+      "name": "Keeper's Loupe",
+      "use": "Reveal Memory Echo clue cards and inspect anchors"
+    },
+    {
+      "id": "TOOL-02",
+      "name": "Soft Fan Brush",
+      "use": "Clean grime from bays and memory-world objects"
+    },
+    {
+      "id": "TOOL-03",
+      "name": "Linen Needle",
+      "use": "Mend tears with the matching canvas weave"
+    },
+    {
+      "id": "TOOL-04",
+      "name": "Palette Knife",
+      "use": "Scrape protective overpaint from hidden layers"
+    },
+    {
+      "id": "TOOL-05",
+      "name": "Colour Mixer & Round Brush",
+      "use": "Mix pigments and apply single or double washes"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "name": "The Dust and the Door",
+      "range": "LVL-01-01..LVL-01-06",
+      "focus": "Cleaning, mending, two-pigment mixing, first steps into memory worlds.",
+      "studio_change": "Shutters open; the Gallery rail returns; the studio's first three restorations become available."
+    },
+    {
+      "id": 2,
+      "name": "The Colour Laboratory",
+      "range": "LVL-02-01..LVL-02-06",
+      "focus": "Pale and Deep tone modifiers, three-vial mixing, bleed clues, the Colourless handprint.",
+      "studio_change": "The Colour Laboratory bench, drying rack and family shelf come back into use."
+    },
+    {
+      "id": 3,
+      "name": "The Keeper's Hand",
+      "range": "LVL-03-01..LVL-03-06",
+      "focus": "Double-wash undercoat and glaze, hidden overpaint, Wren's story, the hidden alcove.",
+      "studio_change": "The Keeper's cabinet, studio piano, reading nook and memory map return."
+    },
+    {
+      "id": 4,
+      "name": "The Colourless",
+      "range": "LVL-04-01..LVL-04-06",
+      "focus": "Rift chains, all mechanics combined, the last memory, three endings.",
+      "studio_change": "The inner atelier door opens; the studio becomes a living gallery of restored memories."
+    }
+  ],
+  "endings": [
+    {
+      "id": "END-A",
+      "name": "Bring Maren Home",
+      "condition": "Always available at SCR-CHOICE-01.",
+      "summary": "Elio opens the painted door. Maren returns; the memory-worlds dim to ordinary paintings, and Elio becomes a Keeper by listening and painting."
+    },
+    {
+      "id": "END-B",
+      "name": "Keep the Door Painted",
+      "condition": "Always available at SCR-CHOICE-01.",
+      "summary": "Elio leaves Maren as the lock and takes up her brush in the studio, tending the gallery and visiting through the canvas."
+    },
+    {
+      "id": "END-C",
+      "name": "Paint a Shared Door",
+      "condition": "All 4 Keepsake Threads and all 4 Marginalia (LVL-X-01..04) restored.",
+      "summary": "Elio, Maren and the memory of Wren repaint the lock as a door with two handles; the sanctuary remains, tended by many, with room for Wren's grief."
+    }
+  ],
+  "keepsakes": [
+    {
+      "id": "KT-01",
+      "name": "Dock Bell Clapper",
+      "level": "LVL-01-04",
+      "text": "The bell clapper still hums if you hold it to your ear."
+    },
+    {
+      "id": "KT-02",
+      "name": "Compass Needle",
+      "level": "LVL-02-05",
+      "text": "A compass needle spins toward a country that has no border."
+    },
+    {
+      "id": "KT-03",
+      "name": "Wren's Brass Thimble",
+      "level": "LVL-03-04",
+      "text": "A brass thimble engraved 'W' sits on the stool, polished by worry."
+    },
+    {
+      "id": "KT-04",
+      "name": "Feathered Bookmark",
+      "level": "LVL-04-02",
+      "text": "A feathered bookmark marks the page where Wren wrote: 'Let me forget.'"
+    }
+  ],
+  "paintings": [
+    {
+      "id": "LVL-01-01",
+      "chapter": 1,
+      "asset_id": "AST-ART-001",
+      "title": "Harbor at Low Tide",
+      "type": "Tutorial",
+      "tier": "Tutorial",
+      "bays": 3,
+      "hues": [
+        "HUE-01",
+        "HUE-07",
+        "HUE-02"
+      ],
+      "tones": [
+        "TONE-01"
+      ],
+      "techniques": [
+        "clean",
+        "two-pigment",
+        "memory-world"
+      ],
+      "new": "Clean grime, mix two-pigment hues, paint a bay, and step into the memory.",
+      "echo": "A brass key hangs inside the skiff, warm from a hand that meant to return.",
+      "keepsake": null,
+      "est_min": 8,
+      "summary": "A damaged ocean painting opens onto a forgotten coastal village frozen at low tide.",
+      "broken_scene": "faded sails, grey sky, grimy quay wall and a torn harbor stone",
+      "restored_scene": "bright tide, sun crest, warm quay stone, and small boats bobbing at the dock",
+      "diorama": "Harbor Quay",
+      "sample": true,
+      "unlock_after": null,
+      "chroma_base": 35
+    },
+    {
+      "id": "LVL-01-02",
+      "chapter": 1,
+      "asset_id": "AST-ART-002",
+      "title": "The Unfinished Portrait",
+      "type": "Tutorial+",
+      "tier": "Easy",
+      "bays": 4,
+      "hues": [
+        "HUE-03",
+        "HUE-01",
+        "HUE-06",
+        "HUE-02"
+      ],
+      "tones": [
+        "TONE-01"
+      ],
+      "techniques": [
+        "overpaint",
+        "two-pigment"
+      ],
+      "new": "Palette Knife: scrape overpaint to reveal the true memory echo.",
+      "echo": "A singer's half-finished aria is pinned beneath the frame.",
+      "keepsake": null,
+      "est_min": 10,
+      "summary": "A portrait with an erased face hides the identity of a woman who asked to be remembered quietly.",
+      "broken_scene": "smudged dress, grey overpaint across the parlor wall and face, dull hair",
+      "restored_scene": "rose dress, tide-blue room, dusk hair and a warm lamplit face",
+      "diorama": "Portrait Parlor",
+      "sample": true,
+      "unlock_after": null,
+      "chroma_base": 40
+    },
+    {
+      "id": "LVL-01-03",
+      "chapter": 1,
+      "asset_id": "AST-ART-003",
+      "title": "The Sleeping Wood",
+      "type": "Standard",
+      "tier": "Easy",
+      "bays": 4,
+      "hues": [
+        "HUE-04",
+        "HUE-07",
+        "HUE-02",
+        "HUE-01"
+      ],
+      "tones": [
+        "TONE-01"
+      ],
+      "techniques": [
+        "tear",
+        "weave",
+        "two-pigment"
+      ],
+      "new": "Linen Needle: choose the matching weave and drag a patch across the tear.",
+      "echo": "A tiny moss print circles the creature's sleeping stone.",
+      "keepsake": null,
+      "est_min": 10,
+      "summary": "A torn forest painting wakes a gentle moss-antlered guardian called Mosskin.",
+      "broken_scene": "torn canopy, grey undergrowth, faded sun shafts and a torn stream",
+      "restored_scene": "leafy canopy, warm trunks, golden sun shafts and a clear blue stream",
+      "diorama": "Sleeping Wood",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 40
+    },
+    {
+      "id": "LVL-01-04",
+      "chapter": 1,
+      "asset_id": "AST-ART-004",
+      "title": "The City That Went Quiet",
+      "type": "Standard",
+      "tier": "Medium",
+      "bays": 5,
+      "hues": [
+        "HUE-06",
+        "HUE-02",
+        "HUE-01",
+        "HUE-03",
+        "HUE-05"
+      ],
+      "tones": [
+        "TONE-01"
+      ],
+      "techniques": [
+        "tear",
+        "weave",
+        "overpaint",
+        "two-pigment"
+      ],
+      "new": "Herringbone weave and Violet (Ultramarine + Carmine).",
+      "echo": "The bell clapper still hums if you hold it to your ear.",
+      "keepsake": "KT-01",
+      "est_min": 12,
+      "summary": "A ruined city artwork reveals a civilization that lost its sounds, not its people.",
+      "broken_scene": "silent grey streets, dull clock, torn bell tower, overpainted banner",
+      "restored_scene": "deep-blue bell tower, sunlit bakery awnings, rose banner and a violet clock",
+      "diorama": "Quiet City",
+      "sample": true,
+      "unlock_after": null,
+      "chroma_base": 45
+    },
+    {
+      "id": "LVL-01-05",
+      "chapter": 1,
+      "asset_id": "AST-ART-005",
+      "title": "The Lighthouse Keeper's Daughter",
+      "type": "Standard",
+      "tier": "Medium",
+      "bays": 5,
+      "hues": [
+        "HUE-01",
+        "HUE-02",
+        "HUE-06",
+        "HUE-03",
+        "HUE-07"
+      ],
+      "tones": [
+        "TONE-01"
+      ],
+      "techniques": [
+        "bleed-clue",
+        "two-pigment"
+      ],
+      "new": "Bleed clue: restoring a neighbour exposes a hidden hue.",
+      "echo": "Nia's chalk marks count seven clean nights at sea.",
+      "keepsake": null,
+      "est_min": 12,
+      "summary": "A stormy lighthouse memory follows Nia, who kept a lamp burning for a father she was sure would return.",
+      "broken_scene": "storm-grey sea, unlit lamp, salt-stained tower and rain-streaked sky",
+      "restored_scene": "bright tide, golden lamp beam, dusk storm clouds and a warm stone tower",
+      "diorama": "Lighthouse Point",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 45
+    },
+    {
+      "id": "LVL-01-06",
+      "chapter": 1,
+      "asset_id": "AST-ART-006",
+      "title": "The Keeper's First Door",
+      "type": "Story",
+      "tier": "Medium",
+      "bays": 5,
+      "hues": [
+        "HUE-07",
+        "HUE-05",
+        "HUE-06",
+        "HUE-04",
+        "HUE-01"
+      ],
+      "tones": [
+        "TONE-01"
+      ],
+      "techniques": [
+        "combined",
+        "two-pigment",
+        "colourless-edge"
+      ],
+      "new": "Combined Chapter 1 tools; the Colourless edge; unlocks the Tone Bench.",
+      "echo": "Maren's note is folded into the doorframe: 'Open the one I painted for you.'",
+      "keepsake": null,
+      "est_min": 14,
+      "summary": "Maren's first painted door reveals the Keeper's role and the grey edge eating the Studio Wall.",
+      "broken_scene": "cracked studio door, grey creeping from the hinges, dull surrounding shelves",
+      "restored_scene": "warm hearth-coloured door, violet frame, leaf-green ivy and a bright tide-blue pane",
+      "diorama": "Keeper's Door",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 45
+    },
+    {
+      "id": "LVL-02-01",
+      "chapter": 2,
+      "asset_id": "AST-ART-007",
+      "title": "Orchard in First Frost",
+      "type": "Tutorial+",
+      "tier": "Easy",
+      "bays": 5,
+      "hues": [
+        "HUE-02",
+        "HUE-03",
+        "HUE-04",
+        "HUE-07",
+        "HUE-01"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "tone",
+        "two-pigment"
+      ],
+      "new": "Tone Bench: Pale adds Bone White; Deep adds Lamp Black.",
+      "echo": "A peach-scented breeze still circles the lowest branch.",
+      "keepsake": null,
+      "est_min": 10,
+      "summary": "A frost-touched orchard restores Elio's memory of mixing the colour of a peach with Maren.",
+      "broken_scene": "frost-grey branches, pale colorless fruit, torn trunk and dim sky",
+      "restored_scene": "pale golden peaches, deep rose apples, frosted leaf greens and a pale tide sky",
+      "diorama": "Glasshouse Garden",
+      "sample": true,
+      "unlock_after": null,
+      "chroma_base": 45
+    },
+    {
+      "id": "LVL-02-02",
+      "chapter": 2,
+      "asset_id": "AST-ART-008",
+      "title": "The Rain-Written Letters",
+      "type": "Standard",
+      "tier": "Medium",
+      "bays": 5,
+      "hues": [
+        "HUE-05",
+        "HUE-01",
+        "HUE-03",
+        "HUE-06",
+        "HUE-07"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "bleed-clue",
+        "tone"
+      ],
+      "new": "Bleed chain across three adjacent bays.",
+      "echo": "Every letter ends with the same line: 'I will remember with you.'",
+      "keepsake": null,
+      "est_min": 13,
+      "summary": "A study of rain-stained letters shows the townspeople who trusted Maren with their memories.",
+      "broken_scene": "run-together ink, grey blotches, faded envelopes and a locked writing desk",
+      "restored_scene": "violet ink, pale tide margins, rose seals and a warm hearth-coloured desk",
+      "diorama": "Glasshouse Garden",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 45
+    },
+    {
+      "id": "LVL-02-03",
+      "chapter": 2,
+      "asset_id": "AST-ART-009",
+      "title": "The Dancer in the Blue Hour",
+      "type": "Standard",
+      "tier": "Medium",
+      "bays": 6,
+      "hues": [
+        "HUE-01",
+        "HUE-05",
+        "HUE-02",
+        "HUE-03",
+        "HUE-06"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "overpaint",
+        "tone",
+        "conflict-clue"
+      ],
+      "new": "Conflicting clue resolved by scraping overpaint first.",
+      "echo": "A single blue slipper waits in the wings for its partner.",
+      "keepsake": null,
+      "est_min": 14,
+      "summary": "A blue-hour theatre painting reveals a dancer's happiest moment was the silence after the music.",
+      "broken_scene": "blue-grey stage, grey overpaint on backdrop, faded costume and dim footlights",
+      "restored_scene": "deep tide backdrop, violet curtain, pale sun footlights and a rose costume",
+      "diorama": "Glasshouse Garden",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 50
+    },
+    {
+      "id": "LVL-02-04",
+      "chapter": 2,
+      "asset_id": "AST-ART-010",
+      "title": "The Glasshouse at Noon",
+      "type": "Standard",
+      "tier": "Medium",
+      "bays": 6,
+      "hues": [
+        "HUE-04",
+        "HUE-02",
+        "HUE-01",
+        "HUE-03",
+        "HUE-07"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "bleed-clue",
+        "tone",
+        "two-pigment"
+      ],
+      "new": "Three-vial mixes with a bleed clue under the leaves.",
+      "echo": "A child's height marks climb the lemon tree, one for each summer.",
+      "keepsake": null,
+      "est_min": 14,
+      "summary": "A glasshouse full of lemons, height marks and a hidden family summer.",
+      "broken_scene": "cracked glass panes, limp grey vines, faded lemons and a dusty path",
+      "restored_scene": "leaf-green vines, sun-gold lemons, pale tide glass and a warm stone path",
+      "diorama": "Glasshouse Garden",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 50
+    },
+    {
+      "id": "LVL-02-05",
+      "chapter": 2,
+      "asset_id": "AST-ART-011",
+      "title": "The Cartographer's Last Map",
+      "type": "Hard",
+      "tier": "Hard",
+      "bays": 6,
+      "hues": [
+        "HUE-07",
+        "HUE-01",
+        "HUE-04",
+        "HUE-05",
+        "HUE-06",
+        "HUE-02"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "tone",
+        "shape-clue"
+      ],
+      "new": "Map-shape clues; optional Keepsake Thread KT-02.",
+      "echo": "A compass needle spins toward a country that has no border.",
+      "keepsake": "KT-02",
+      "est_min": 16,
+      "summary": "A map room points to a country inside the last canvas and hides the Compass Needle keepsake.",
+      "broken_scene": "torn parchment, grey seas, smudged coastlines and a blank compass rose",
+      "restored_scene": "warm parchment, tide-blue seas, leaf-green coasts and a sunlit compass rose",
+      "diorama": "Glasshouse Garden",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 50
+    },
+    {
+      "id": "LVL-02-06",
+      "chapter": 2,
+      "asset_id": "AST-ART-012",
+      "title": "The Colourless at the Window",
+      "type": "Story",
+      "tier": "Hard",
+      "bays": 6,
+      "hues": [
+        "HUE-03",
+        "HUE-01",
+        "HUE-07",
+        "HUE-02",
+        "HUE-06",
+        "HUE-05"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "combined",
+        "tone",
+        "colourless-handprint"
+      ],
+      "new": "Full tone mixing; the first Colourless handprint; unlocks the Double-Wash Bench.",
+      "echo": "The grey handprint is small, as if left by someone asking to be let in.",
+      "keepsake": null,
+      "est_min": 17,
+      "summary": "A studio window shows a small grey handprint and the first true hint of what the Colourless is.",
+      "broken_scene": "grey curtain, fogged pane, overpainted desk and a pale grey handprint",
+      "restored_scene": "deep rose curtain, pale tide glass, warm desk, sunlit lamp and a deep-blue handprint",
+      "diorama": "Glasshouse Garden",
+      "sample": true,
+      "unlock_after": null,
+      "chroma_base": 50
+    },
+    {
+      "id": "LVL-03-01",
+      "chapter": 3,
+      "asset_id": "AST-ART-013",
+      "title": "The Wedding That Was Never Painted",
+      "type": "Tutorial+",
+      "tier": "Medium",
+      "bays": 6,
+      "hues": [
+        "HUE-03",
+        "HUE-02",
+        "HUE-07",
+        "HUE-01",
+        "HUE-05",
+        "HUE-04",
+        "HUE-06"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "double-wash",
+        "overpaint",
+        "tear"
+      ],
+      "new": "Double-wash: mix the undercoat, paint it, then mix and glaze the second colour.",
+      "echo": "A single place card reads 'For the day we choose again.'",
+      "keepsake": null,
+      "est_min": 14,
+      "summary": "An empty wedding banquet holds two versions of one day: the leaving and the staying.",
+      "broken_scene": "bare table, grey doorway, cracked chair and unlit lantern",
+      "restored_scene": "pale rose-and-gold cloth, warm doorway, violet window and a double-washed lantern",
+      "diorama": "Keeper's Studio Memory",
+      "sample": true,
+      "unlock_after": null,
+      "chroma_base": 50
+    },
+    {
+      "id": "LVL-03-02",
+      "chapter": 3,
+      "asset_id": "AST-ART-014",
+      "title": "The Boy Who Painted Birds",
+      "type": "Standard",
+      "tier": "Medium",
+      "bays": 6,
+      "hues": [
+        "HUE-02",
+        "HUE-01",
+        "HUE-04",
+        "HUE-03",
+        "HUE-05",
+        "HUE-06"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "double-wash",
+        "overpaint"
+      ],
+      "new": "Overpaint beneath a double-wash.",
+      "echo": "A painted bird carries a tiny 'E' in the corner of its wing.",
+      "keepsake": null,
+      "est_min": 15,
+      "summary": "A child's painting of birds, buried under grey sky, turns out to be Elio's own forgotten work.",
+      "broken_scene": "grey sky, smeared birds, overpainted wing and a faded green hill",
+      "restored_scene": "tide-blue sky, sun-and-leaf birds, rose wing details and a violet twilight edge",
+      "diorama": "Keeper's Studio Memory",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 50
+    },
+    {
+      "id": "LVL-03-03",
+      "chapter": 3,
+      "asset_id": "AST-ART-015",
+      "title": "The Winter Market",
+      "type": "Standard",
+      "tier": "Hard",
+      "bays": 7,
+      "hues": [
+        "HUE-07",
+        "HUE-03",
+        "HUE-02",
+        "HUE-01",
+        "HUE-04",
+        "HUE-05",
+        "HUE-06"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "double-wash",
+        "shared-clue"
+      ],
+      "new": "Shared clue across three market stalls.",
+      "echo": "A lantern coin still bears the baker's thumbprint.",
+      "keepsake": null,
+      "est_min": 17,
+      "summary": "A winter market shows a town bringing Maren one memory each to keep warm.",
+      "broken_scene": "empty stalls, grey lanterns, faded garlands and frost-dim cobbles",
+      "restored_scene": "hearth-warm stalls, rose garlands, sun lanterns and deep-blue winter sky",
+      "diorama": "Keeper's Studio Memory",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 55
+    },
+    {
+      "id": "LVL-03-04",
+      "chapter": 3,
+      "asset_id": "AST-ART-016",
+      "title": "The Keeper's Apprentice",
+      "type": "Hard",
+      "tier": "Hard",
+      "bays": 7,
+      "hues": [
+        "HUE-07",
+        "HUE-02",
+        "HUE-01",
+        "HUE-03",
+        "HUE-04",
+        "HUE-05",
+        "HUE-06"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "double-wash",
+        "overpaint",
+        "weave"
+      ],
+      "new": "Full double-wash and herringbone mend; Wren is revealed; optional Keepsake KT-03.",
+      "echo": "A brass thimble engraved 'W' sits on the stool, polished by worry.",
+      "keepsake": "KT-03",
+      "est_min": 19,
+      "summary": "Maren's former apprentice Wren is revealed as the grief that became the Colourless.",
+      "broken_scene": "cracked bench, grey apron, overpainted palette and an open door swallowing colour",
+      "restored_scene": "deep hearth bench, tide-and-dusk apron, violet palette, sun-lit lamp and a pale tide doorway",
+      "diorama": "Keeper's Studio Memory",
+      "sample": true,
+      "unlock_after": null,
+      "chroma_base": 55
+    },
+    {
+      "id": "LVL-03-05",
+      "chapter": 3,
+      "asset_id": "AST-ART-017",
+      "title": "The House with Two Doors",
+      "type": "Hard",
+      "tier": "Hard",
+      "bays": 7,
+      "hues": [
+        "HUE-07",
+        "HUE-01",
+        "HUE-06",
+        "HUE-05",
+        "HUE-03",
+        "HUE-02",
+        "HUE-04"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "double-wash",
+        "overpaint",
+        "hidden-clue"
+      ],
+      "new": "Hidden alcove clue behind the second door.",
+      "echo": "The floorboards behind the false wall are swept clean, as if expecting Elio.",
+      "keepsake": null,
+      "est_min": 19,
+      "summary": "A house split between two doors hides the alcove where Maren kept the last canvas.",
+      "broken_scene": "sealed second door, grey hallway, overpainted wall and dim parlor",
+      "restored_scene": "two warm doors, tide-blue hallway, hidden violet alcove and a sun-rose parlor",
+      "diorama": "Keeper's Studio Memory",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 55
+    },
+    {
+      "id": "LVL-03-06",
+      "chapter": 3,
+      "asset_id": "AST-ART-018",
+      "title": "The Colourless Remembers",
+      "type": "Story",
+      "tier": "Hard",
+      "bays": 7,
+      "hues": [
+        "HUE-06",
+        "HUE-05",
+        "HUE-01",
+        "HUE-03",
+        "HUE-07",
+        "HUE-04",
+        "HUE-02"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "double-wash",
+        "overpaint",
+        "combined"
+      ],
+      "new": "All Chapter 3 tools; Wren speaks; unlocks the Rift Lens.",
+      "echo": "A blank sketchbook page holds one pressed blue petal.",
+      "keepsake": null,
+      "est_min": 21,
+      "summary": "Wren's grey portrait explains how the Colourless was born from refused grief and unlocks the Rift Lens.",
+      "broken_scene": "grey face, blank sketchbook, overpainted studio and colorless brush",
+      "restored_scene": "dusk-and-violet portrait, one tide-blue petal, warm hearth studio and a sun-lit brush",
+      "diorama": "Keeper's Studio Memory",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 55
+    },
+    {
+      "id": "LVL-04-01",
+      "chapter": 4,
+      "asset_id": "AST-ART-019",
+      "title": "The Unpainted Sea",
+      "type": "Tutorial+",
+      "tier": "Medium",
+      "bays": 7,
+      "hues": [
+        "HUE-01",
+        "HUE-06",
+        "HUE-02",
+        "HUE-03",
+        "HUE-05",
+        "HUE-07"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "double-wash",
+        "rift"
+      ],
+      "new": "Rift chain: restore the upstream bay first, then follow the arrow downstream.",
+      "echo": "A small paper boat has been refolded many times, never lost.",
+      "keepsake": null,
+      "est_min": 15,
+      "summary": "A grey sea with one stubborn paper boat shows how the Colourless drains colour along rift chains.",
+      "broken_scene": "unpainted grey water, grey village roofs, folded paper boat and lifeless sky",
+      "restored_scene": "tide-blue sea, sunlit roofs, rose sails, violet shadows and a warm quay",
+      "diorama": "Last Kitchen by the Sea",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 55
+    },
+    {
+      "id": "LVL-04-02",
+      "chapter": 4,
+      "asset_id": "AST-ART-020",
+      "title": "The Library of Closed Eyes",
+      "type": "Standard",
+      "tier": "Hard",
+      "bays": 8,
+      "hues": [
+        "HUE-06",
+        "HUE-05",
+        "HUE-07",
+        "HUE-04",
+        "HUE-02",
+        "HUE-01",
+        "HUE-03"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "rift",
+        "double-wash"
+      ],
+      "new": "Two rift chains; Wren's plea; optional Keepsake KT-04.",
+      "echo": "A feathered bookmark marks the page where Wren wrote: 'Let me forget.'",
+      "keepsake": "KT-04",
+      "est_min": 19,
+      "summary": "An archive of closed books holds Wren's repeated plea to forget and Maren's single answer.",
+      "broken_scene": "grey shelves, shut books, colorless reading room and one grey bookmark",
+      "restored_scene": "dusk-pale shelves, violet spines, hearth reading lamp, leaf and sun book covers with a feathered bookmark",
+      "diorama": "Last Kitchen by the Sea",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 60
+    },
+    {
+      "id": "LVL-04-03",
+      "chapter": 4,
+      "asset_id": "AST-ART-021",
+      "title": "The Woman Who Waited",
+      "type": "Standard",
+      "tier": "Hard",
+      "bays": 8,
+      "hues": [
+        "HUE-03",
+        "HUE-02",
+        "HUE-01",
+        "HUE-07",
+        "HUE-06",
+        "HUE-04",
+        "HUE-05"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "rift",
+        "double-wash",
+        "overpaint"
+      ],
+      "new": "Rift plus double-wash under overpaint.",
+      "echo": "A tea cup has been reheated so many times the glaze has clouded.",
+      "keepsake": null,
+      "est_min": 20,
+      "summary": "Maren waits at a table set for two and admits she missed one supper with her own child.",
+      "broken_scene": "cold grey table, two empty cups, overpainted window and unlit hearth",
+      "restored_scene": "deep rose table, pale sun cups, tide window, warm hearth and a violet dusk",
+      "diorama": "Last Kitchen by the Sea",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 60
+    },
+    {
+      "id": "LVL-04-04",
+      "chapter": 4,
+      "asset_id": "AST-ART-022",
+      "title": "The Garden Beneath the Snow",
+      "type": "Standard",
+      "tier": "Hard",
+      "bays": 8,
+      "hues": [
+        "HUE-04",
+        "HUE-03",
+        "HUE-01",
+        "HUE-02",
+        "HUE-05",
+        "HUE-07"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "rift",
+        "double-wash"
+      ],
+      "new": "Pale-tone rift chain.",
+      "echo": "A child's mitten lies beside a half-built snow lantern.",
+      "keepsake": null,
+      "est_min": 20,
+      "summary": "A frozen garden holds Elio's childhood laugh and a half-built snow lantern.",
+      "broken_scene": "grey snow, bowed colorless branches, faded mitten and dim lantern",
+      "restored_scene": "pale leaf-green shoots, pale rose blossoms, pale tide snow and a sun-and-violet lantern",
+      "diorama": "Last Kitchen by the Sea",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 60
+    },
+    {
+      "id": "LVL-04-05",
+      "chapter": 4,
+      "asset_id": "AST-ART-023",
+      "title": "The Door in the Wall",
+      "type": "Hard",
+      "tier": "Hard",
+      "bays": 8,
+      "hues": [
+        "HUE-07",
+        "HUE-05",
+        "HUE-06",
+        "HUE-04",
+        "HUE-01",
+        "HUE-03",
+        "HUE-02"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "rift",
+        "double-wash",
+        "overpaint"
+      ],
+      "new": "Complex rift and double-wash; the hidden final painting is revealed.",
+      "echo": "Fresh paint marks the hidden door: Maren signed it with two fingerprints.",
+      "keepsake": null,
+      "est_min": 22,
+      "summary": "The wall behind the studio opens onto the hidden alcove and the last canvas, Elio, Age Seven.",
+      "broken_scene": "wet paint over a hidden seam, grey hall, overpainted door and dim alcove",
+      "restored_scene": "hearth-and-violet door, leaf ivy, tide-blue hall, rose-and-sun alcove with two fingerprints",
+      "diorama": "Last Kitchen by the Sea",
+      "sample": false,
+      "unlock_after": null,
+      "chroma_base": 60
+    },
+    {
+      "id": "LVL-04-06",
+      "chapter": 4,
+      "asset_id": "AST-ART-024",
+      "title": "Elio, Age Seven",
+      "type": "Finale",
+      "tier": "Expert",
+      "bays": 9,
+      "hues": [
+        "HUE-01",
+        "HUE-02",
+        "HUE-03",
+        "HUE-04",
+        "HUE-05",
+        "HUE-06",
+        "HUE-07"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "all",
+        "rift",
+        "double-wash",
+        "overpaint",
+        "tear"
+      ],
+      "new": "Every mechanic combined: three rift chains, five double-washes, tears and overpaint; final memory and three-ending choice.",
+      "echo": "N/A — the final painting has no optional Echo anchor; the whole memory is the reward.",
+      "keepsake": null,
+      "est_min": 28,
+      "summary": "The hidden portrait of Elio at seven reveals Maren painted herself into the last family memory as its lock.",
+      "broken_scene": "grey kitchen, torn curtain, overpainted door handle, colorless shawl and a faded child's hand",
+      "restored_scene": "pale sun window, pale tide curtain, deep rose shawl, deep leaf sleeve, warm table, and a painted door with two hands",
+      "diorama": "Last Kitchen by the Sea",
+      "sample": true,
+      "unlock_after": "LVL-04-05",
+      "chroma_base": 65
+    },
+    {
+      "id": "LVL-X-01",
+      "chapter": 5,
+      "asset_id": "AST-ART-025",
+      "title": "The Kettle That Sang",
+      "type": "Bonus",
+      "tier": "Relax",
+      "bays": 5,
+      "hues": [
+        "HUE-02",
+        "HUE-07",
+        "HUE-03",
+        "HUE-01",
+        "HUE-04"
+      ],
+      "tones": [
+        "TONE-01"
+      ],
+      "techniques": [
+        "two-pigment",
+        "tear"
+      ],
+      "new": "A quiet Chapter 1-style still life unlocked after LVL-01-06.",
+      "echo": "Steam once whistled the first two notes of Maren's work song.",
+      "keepsake": null,
+      "est_min": 10,
+      "summary": "Optional kitchen still life of a kettle, a bright window and a song Maren hummed every morning.",
+      "broken_scene": "dull copper kettle, grey window, chipped hearth tile and torn cloth",
+      "restored_scene": "sun-bright copper kettle, tide-blue window, rose cloth and warm hearth tiles",
+      "diorama": "Studio Still Life",
+      "sample": false,
+      "unlock_after": "LVL-01-06",
+      "chroma_base": 45
+    },
+    {
+      "id": "LVL-X-02",
+      "chapter": 5,
+      "asset_id": "AST-ART-026",
+      "title": "The Umbrella Tree",
+      "type": "Bonus",
+      "tier": "Relax",
+      "bays": 6,
+      "hues": [
+        "HUE-04",
+        "HUE-01",
+        "HUE-02",
+        "HUE-07",
+        "HUE-05",
+        "HUE-03"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "tone",
+        "tear"
+      ],
+      "new": "A quiet Chapter 2-style garden study unlocked after LVL-02-06.",
+      "echo": "Every painted raindrop falls upward into the leaves.",
+      "keepsake": null,
+      "est_min": 13,
+      "summary": "Optional garden study of a broad tree whose leaves catch rain like umbrellas.",
+      "broken_scene": "grey leaves, faded rain, pale trunk and colorless sky",
+      "restored_scene": "pale and deep leaf greens, tide rain, sun highlights, violet shade and a warm trunk",
+      "diorama": "Studio Still Life",
+      "sample": false,
+      "unlock_after": "LVL-02-06",
+      "chroma_base": 50
+    },
+    {
+      "id": "LVL-X-03",
+      "chapter": 5,
+      "asset_id": "AST-ART-027",
+      "title": "The Paper Theatre",
+      "type": "Bonus",
+      "tier": "Relax",
+      "bays": 6,
+      "hues": [
+        "HUE-03",
+        "HUE-05",
+        "HUE-02",
+        "HUE-06",
+        "HUE-04",
+        "HUE-07"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "double-wash",
+        "overpaint"
+      ],
+      "new": "A quiet Chapter 3-style toy theatre unlocked after LVL-03-06.",
+      "echo": "The paper curtain rises on a stage that fits in Elio's palm.",
+      "keepsake": null,
+      "est_min": 14,
+      "summary": "Optional paper theatre with a tiny stage whose curtain rises when restored.",
+      "broken_scene": "creased paper curtain, grey footlights, overpainted backdrop and dim seats",
+      "restored_scene": "rose and violet curtain, sun footlights, dusk and leaf backdrop and hearth-warm seats",
+      "diorama": "Studio Still Life",
+      "sample": false,
+      "unlock_after": "LVL-03-06",
+      "chroma_base": 50
+    },
+    {
+      "id": "LVL-X-04",
+      "chapter": 5,
+      "asset_id": "AST-ART-028",
+      "title": "The Morning After the Rain",
+      "type": "Bonus",
+      "tier": "Relax",
+      "bays": 7,
+      "hues": [
+        "HUE-01",
+        "HUE-02",
+        "HUE-04",
+        "HUE-03",
+        "HUE-05",
+        "HUE-07",
+        "HUE-06"
+      ],
+      "tones": [
+        "TONE-01",
+        "TONE-02",
+        "TONE-03"
+      ],
+      "techniques": [
+        "rift",
+        "double-wash",
+        "tear"
+      ],
+      "new": "A quiet Chapter 4-style street study unlocked after LVL-04-06.",
+      "echo": "Puddles hold a sky that is slightly brighter than the one above.",
+      "keepsake": null,
+      "est_min": 17,
+      "summary": "Optional post-rain street with puddles, shutters and a bright morning sky.",
+      "broken_scene": "grey wet street, shuttered windows, colorless puddles and torn awning",
+      "restored_scene": "tide-bright puddles, sunlit shutters, leaf and rose awnings, violet door and warm cobbles",
+      "diorama": "Studio Still Life",
+      "sample": false,
+      "unlock_after": "LVL-04-06",
+      "chroma_base": 55
+    }
+  ],
+  "canonical_sites": {
+    "LVL-01-01": [
+      {
+        "bay": "B1",
+        "name": "Clouded sail",
+        "clue": "A blue wave hides under the sailcloth.",
+        "paint": [
+          "HUE-01",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B2",
+        "name": "Torn quay wall",
+        "clue": "Warm stone at the water's edge.",
+        "paint": [
+          "HUE-07",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": "linen",
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B3",
+        "name": "Faded sun crest",
+        "clue": "The morning wears a crown of rays.",
+        "paint": [
+          "HUE-02",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      }
+    ],
+    "LVL-01-02": [
+      {
+        "bay": "B1",
+        "name": "Collar and dress",
+        "clue": "A singer's rose-coloured sleeve.",
+        "paint": [
+          "HUE-03",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": "cross",
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B2",
+        "name": "Darkened parlor wall",
+        "clue": "A cold blue room behind the grey.",
+        "paint": [
+          "HUE-01",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 1,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B3",
+        "name": "Combed hair",
+        "clue": "Evening gathers at the temples.",
+        "paint": [
+          "HUE-06",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B4",
+        "name": "Erased face",
+        "clue": "Lamplight rests on a cheek.",
+        "paint": [
+          "HUE-02",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 2,
+        "undercoat": null,
+        "rift": null
+      }
+    ],
+    "LVL-01-04": [
+      {
+        "bay": "B1",
+        "name": "Bell tower",
+        "clue": "A deep blue shadow over the belfry.",
+        "paint": [
+          "HUE-06",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": "herringbone",
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B2",
+        "name": "Bakery awning",
+        "clue": "Warm bread light under the stripes.",
+        "paint": [
+          "HUE-02",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B3",
+        "name": "Canal",
+        "clue": "The water remembers the sky.",
+        "paint": [
+          "HUE-01",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": "linen",
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B4",
+        "name": "Memorial banner",
+        "clue": "A ribbon the colour of a petal.",
+        "paint": [
+          "HUE-03",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 1,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B5",
+        "name": "Clock face",
+        "clue": "Two blues and a red make the hour bloom.",
+        "paint": [
+          "HUE-05",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      }
+    ],
+    "LVL-02-01": [
+      {
+        "bay": "B1",
+        "name": "Peach",
+        "clue": "Sunlight thinned with morning mist.",
+        "paint": [
+          "HUE-02",
+          "TONE-02"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B2",
+        "name": "Deep apple",
+        "clue": "A petal cooled by long shadow.",
+        "paint": [
+          "HUE-03",
+          "TONE-03"
+        ],
+        "grime": false,
+        "tear": "cross",
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B3",
+        "name": "Frosted leaf",
+        "clue": "Leaf light touched with frost.",
+        "paint": [
+          "HUE-04",
+          "TONE-02"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B4",
+        "name": "Orchard trunk",
+        "clue": "Hearthstone in evening shade.",
+        "paint": [
+          "HUE-07",
+          "TONE-03"
+        ],
+        "grime": false,
+        "tear": "cross",
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B5",
+        "name": "Sky",
+        "clue": "Tide colour after snow.",
+        "paint": [
+          "HUE-01",
+          "TONE-02"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      }
+    ],
+    "LVL-02-06": [
+      {
+        "bay": "B1",
+        "name": "Curtain",
+        "clue": "A petal at dusk.",
+        "paint": [
+          "HUE-03",
+          "TONE-03"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B2",
+        "name": "Windowpane",
+        "clue": "Tide colour behind breath-fog.",
+        "paint": [
+          "HUE-01",
+          "TONE-02"
+        ],
+        "grime": false,
+        "tear": "linen",
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B3",
+        "name": "Writing desk",
+        "clue": "Warm wood under a grey skin.",
+        "paint": [
+          "HUE-07",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 1,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B4",
+        "name": "Lamp",
+        "clue": "Sunlight softened by a lampshade.",
+        "paint": [
+          "HUE-02",
+          "TONE-02"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B5",
+        "name": "Grey handprint",
+        "clue": "A crescent shadow with no lamp to cast it.",
+        "paint": [
+          "HUE-06",
+          "TONE-03"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 2,
+        "undercoat": null,
+        "rift": null
+      },
+      {
+        "bay": "B6",
+        "name": "Studio wall",
+        "clue": "A star colour hidden by the curtain; restore B1 to read it.",
+        "paint": [
+          "HUE-05",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": "herringbone",
+        "overpaint": 0,
+        "undercoat": null,
+        "rift": null
+      }
+    ],
+    "LVL-03-01": [
+      {
+        "bay": "B1",
+        "name": "Tablecloth",
+        "clue": "Undercoat petal; glaze sunlight through cloth.",
+        "paint": [
+          "HUE-02",
+          "TONE-02"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-03",
+          "TONE-02"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B2",
+        "name": "Chair",
+        "clue": "Undercoat evening hearth; glaze a single petal.",
+        "paint": [
+          "HUE-03",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": "cross",
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-07",
+          "TONE-03"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B3",
+        "name": "Doorway",
+        "clue": "Undercoat open water; glaze a pale star.",
+        "paint": [
+          "HUE-05",
+          "TONE-02"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-01",
+          "TONE-01"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B4",
+        "name": "Cake",
+        "clue": "Undercoat pale sun; glaze pale petal.",
+        "paint": [
+          "HUE-03",
+          "TONE-02"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 1,
+        "undercoat": [
+          "HUE-02",
+          "TONE-02"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B5",
+        "name": "Lantern",
+        "clue": "Undercoat late sun; glaze warm stone.",
+        "paint": [
+          "HUE-07",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-02",
+          "TONE-03"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B6",
+        "name": "Window",
+        "clue": "Undercoat frost leaf; glaze evening blue.",
+        "paint": [
+          "HUE-06",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": "linen",
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-04",
+          "TONE-02"
+        ],
+        "rift": null
+      }
+    ],
+    "LVL-03-04": [
+      {
+        "bay": "B1",
+        "name": "Workbench",
+        "clue": "Undercoat shadowed wood; glaze pale sun.",
+        "paint": [
+          "HUE-02",
+          "TONE-02"
+        ],
+        "grime": false,
+        "tear": "herringbone",
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-07",
+          "TONE-03"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B2",
+        "name": "Apron",
+        "clue": "Undercoat water; glaze a closed evening.",
+        "paint": [
+          "HUE-06",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-01",
+          "TONE-01"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B3",
+        "name": "Palette",
+        "clue": "Undercoat pale petal; glaze star-blue.",
+        "paint": [
+          "HUE-05",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 2,
+        "undercoat": [
+          "HUE-03",
+          "TONE-02"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B4",
+        "name": "Jar of brushes",
+        "clue": "Undercoat deep leaf; glaze full sun.",
+        "paint": [
+          "HUE-02",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-04",
+          "TONE-03"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B5",
+        "name": "Stool",
+        "clue": "Undercoat hearth; glaze a pale star.",
+        "paint": [
+          "HUE-05",
+          "TONE-02"
+        ],
+        "grime": false,
+        "tear": "linen",
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-07",
+          "TONE-01"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B6",
+        "name": "Hanging lamp",
+        "clue": "Undercoat pale sun; glaze a deep petal.",
+        "paint": [
+          "HUE-03",
+          "TONE-03"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 1,
+        "undercoat": [
+          "HUE-02",
+          "TONE-02"
+        ],
+        "rift": null
+      },
+      {
+        "bay": "B7",
+        "name": "Open door",
+        "clue": "Undercoat pale evening; glaze pale water.",
+        "paint": [
+          "HUE-01",
+          "TONE-02"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-06",
+          "TONE-02"
+        ],
+        "rift": null
+      }
+    ],
+    "LVL-04-06": [
+      {
+        "bay": "B1",
+        "name": "Kitchen window",
+        "clue": "Source: pale sunlight on glass; glaze pale water.",
+        "paint": [
+          "HUE-01",
+          "TONE-02"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-02",
+          "TONE-02"
+        ],
+        "rift": [
+          "R1",
+          1
+        ]
+      },
+      {
+        "bay": "B2",
+        "name": "Curtain",
+        "clue": "Undercoat petal; glaze pale sun.",
+        "paint": [
+          "HUE-02",
+          "TONE-02"
+        ],
+        "grime": false,
+        "tear": "linen",
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-03",
+          "TONE-01"
+        ],
+        "rift": [
+          "R1",
+          2
+        ]
+      },
+      {
+        "bay": "B3",
+        "name": "Maren's shawl",
+        "clue": "Source: deep petal; glaze evening.",
+        "paint": [
+          "HUE-06",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-03",
+          "TONE-03"
+        ],
+        "rift": [
+          "R2",
+          1
+        ]
+      },
+      {
+        "bay": "B4",
+        "name": "Elio's sleeve",
+        "clue": "Undercoat water; glaze deep leaf.",
+        "paint": [
+          "HUE-04",
+          "TONE-03"
+        ],
+        "grime": false,
+        "tear": "cross",
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-01",
+          "TONE-01"
+        ],
+        "rift": [
+          "R2",
+          2
+        ]
+      },
+      {
+        "bay": "B5",
+        "name": "Table",
+        "clue": "Undercoat shadowed wood; glaze full sun.",
+        "paint": [
+          "HUE-02",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 1,
+        "undercoat": [
+          "HUE-07",
+          "TONE-03"
+        ],
+        "rift": [
+          "R2",
+          3
+        ]
+      },
+      {
+        "bay": "B6",
+        "name": "Painted door frame",
+        "clue": "Source: warm hearth; glaze star-blue.",
+        "paint": [
+          "HUE-05",
+          "TONE-01"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-07",
+          "TONE-01"
+        ],
+        "rift": [
+          "R3",
+          1
+        ]
+      },
+      {
+        "bay": "B7",
+        "name": "Door panel",
+        "clue": "Undercoat pale evening; glaze deep water.",
+        "paint": [
+          "HUE-01",
+          "TONE-03"
+        ],
+        "grime": false,
+        "tear": "herringbone",
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-06",
+          "TONE-02"
+        ],
+        "rift": [
+          "R3",
+          2
+        ]
+      },
+      {
+        "bay": "B8",
+        "name": "Door handle",
+        "clue": "Undercoat late sun; glaze petal.",
+        "paint": [
+          "HUE-03",
+          "TONE-01"
+        ],
+        "grime": false,
+        "tear": null,
+        "overpaint": 2,
+        "undercoat": [
+          "HUE-02",
+          "TONE-03"
+        ],
+        "rift": [
+          "R3",
+          3
+        ]
+      },
+      {
+        "bay": "B9",
+        "name": "Elio's painted hand",
+        "clue": "Undercoat frost leaf; glaze deep petal.",
+        "paint": [
+          "HUE-03",
+          "TONE-03"
+        ],
+        "grime": true,
+        "tear": null,
+        "overpaint": 0,
+        "undercoat": [
+          "HUE-04",
+          "TONE-02"
+        ],
+        "rift": [
+          "R3",
+          4
+        ]
+      }
+    ]
+  },
+  "studio_restorations": [
+    {
+      "id": "UP-01",
+      "name": "Clear the Front Window",
+      "cost": 40,
+      "prereq": "LVL-01-01",
+      "effect": "Dust clears from the front window; daylight and street colour enter the studio."
+    },
+    {
+      "id": "UP-02",
+      "name": "Sweep the Oak Floor",
+      "cost": 50,
+      "prereq": "LVL-01-02",
+      "effect": "Debris clears; the woven oval rug appears under the easel."
+    },
+    {
+      "id": "UP-03",
+      "name": "Rehang the Gallery Rail",
+      "cost": 60,
+      "prereq": "LVL-01-03",
+      "effect": "A brass rail and hanging wires return; restored paintings display in order on the Studio Wall."
+    },
+    {
+      "id": "UP-04",
+      "name": "Wash the Skylight",
+      "cost": 70,
+      "prereq": "LVL-01-06",
+      "effect": "A soft sunbeam and drifting dust motes cross the restoration easel."
+    },
+    {
+      "id": "UP-05",
+      "name": "Restore the Colour Laboratory Bench",
+      "cost": 80,
+      "prereq": "LVL-02-01",
+      "effect": "The mixing bench is polished; glass vials and pigment bottles gleam in their rack."
+    },
+    {
+      "id": "UP-06",
+      "name": "Repair the Drying Rack",
+      "cost": 90,
+      "prereq": "LVL-02-02",
+      "effect": "The drying rack straightens; small pots of ivy and rosemary return to the sill."
+    },
+    {
+      "id": "UP-07",
+      "name": "Reframe the Family Shelf",
+      "cost": 100,
+      "prereq": "LVL-02-06",
+      "effect": "Family frames, a chipped teacup and a bowl of buttons return to the shelf."
+    },
+    {
+      "id": "UP-08",
+      "name": "Reopen the Keeper's Cabinet",
+      "cost": 110,
+      "prereq": "LVL-03-01",
+      "effect": "Spools of Memory Thread appear in the cabinet, one for every restored painting."
+    },
+    {
+      "id": "UP-09",
+      "name": "Tune the Studio Piano",
+      "cost": 120,
+      "prereq": "LVL-03-02",
+      "effect": "The upright piano returns to tune; the Studio Morning music gains its felt-piano melody layer."
+    },
+    {
+      "id": "UP-10",
+      "name": "Relight the Reading Lamp",
+      "cost": 130,
+      "prereq": "LVL-03-03",
+      "effect": "A warm reading nook appears with Maren's chair and a stack of sketchbooks."
+    },
+    {
+      "id": "UP-11",
+      "name": "Restore the Memory Map",
+      "cost": 140,
+      "prereq": "LVL-04-01",
+      "effect": "A wall map fills with coloured threads linking every restored memory world."
+    },
+    {
+      "id": "UP-12",
+      "name": "Open the Inner Atelier Door",
+      "cost": 150,
+      "prereq": "LVL-04-05",
+      "effect": "Maren's inner atelier door opens; the studio glows as a complete living gallery."
+    }
+  ],
+  "tool_finishes": [
+    {
+      "id": "TU-01",
+      "name": "Brass-rim Keeper's Loupe",
+      "cost": 30,
+      "effect": "Cosmetic brass rim and soft glint on the Loupe; no rule change."
+    },
+    {
+      "id": "TU-02",
+      "name": "Starglass Keeper's Loupe",
+      "cost": 60,
+      "effect": "Extra constellation sparkle when a clue card opens; no rule change."
+    },
+    {
+      "id": "TU-03",
+      "name": "Goose-down Soft Fan",
+      "cost": 30,
+      "effect": "Softer dust plume VFX; no rule change."
+    },
+    {
+      "id": "TU-04",
+      "name": "Silk-bristle Soft Fan",
+      "cost": 60,
+      "effect": "Decorative handle and warm highlight trail; no rule change."
+    },
+    {
+      "id": "TU-05",
+      "name": "Silver-eye Linen Needle",
+      "cost": 40,
+      "effect": "Silver needle glint and soft pluck; no rule change."
+    },
+    {
+      "id": "TU-06",
+      "name": "Ivory-handle Linen Needle",
+      "cost": 70,
+      "effect": "Ivory handle skin; no rule change."
+    },
+    {
+      "id": "TU-07",
+      "name": "Wide-blade Palette Knife",
+      "cost": 40,
+      "effect": "Decorative wider glint, identical scrape area; no rule change."
+    },
+    {
+      "id": "TU-08",
+      "name": "Damascus Palette Knife",
+      "cost": 70,
+      "effect": "Engraved blade skin; no rule change."
+    },
+    {
+      "id": "TU-09",
+      "name": "Marble Colour Mixer",
+      "cost": 50,
+      "effect": "Marble palette bowl skin; no rule change."
+    },
+    {
+      "id": "TU-10",
+      "name": "Gilded Colour Stirrer",
+      "cost": 90,
+      "effect": "Gold stirrer VFX in the mixing well; no rule change."
+    }
+  ],
+  "economy": {
+    "currency": "CUR-01 Chroma",
+    "start": 0,
+    "cap": 9999,
+    "chapter_bonus": 30,
+    "echo_bonus": 10,
+    "story_base": 1220,
+    "marginalia_base": 200,
+    "max_income": 1810,
+    "restoration_total": 1140,
+    "tool_finish_total": 540
+  }
+}

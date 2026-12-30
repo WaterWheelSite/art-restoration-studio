@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "Art Restoration Studio \u2014 Chroma economy simulation",
+    "runs_per_cohort": 10000,
+    "seed": 20261230,
+    "cohorts": 3,
+    "currency": "CUR-01 Chroma",
+    "cap": 9999,
+    "start": 0,
+    "pass_criteria": "0 blocked story runs, 0 negative balances, 0 soft locks, every cohort completes all 24 story paintings",
+    "result": "PASS",
+    "note": "Host-side simulation of the design ledger, not a Unity runtime test or player-behaviour evidence."
+  },
+  "ledger": {
+    "story_base_total": 1220,
+    "marginalia_base_total": 200,
+    "chapter_bonus_total": 120,
+    "echo_bonus_per_echo": 10,
+    "echo_count": 27,
+    "max_income": 1810,
+    "restoration_total": 1140,
+    "tool_finish_total": 540,
+    "total_sinks": 1680
+  },
+  "cohorts": [
+    {
+      "cohort": "Story-Focused",
+      "runs": 10000,
+      "echo_prob": 0.4,
+      "marginalia": false,
+      "story_complete_runs": 10000,
+      "blocked_story_runs": 0,
+      "negative_balance_events": 0,
+      "all_purchases_possible_runs": 0,
+      "final_balance": {
+        "mean": 40.41,
+        "median": 40.0,
+        "p10": 10,
+        "p90": 70,
+        "min": 0,
+        "max": 130
+      },
+      "minimum_balance_ever": 0,
+      "avg_earned": 1432.03,
+      "avg_spent": 1391.62,
+      "avg_restorations_owned": 10.06,
+      "avg_tool_finishes_owned": 9.92,
+      "avg_marginalia_done": 0
+    },
+    {
+      "cohort": "Explorer",
+      "runs": 10000,
+      "echo_prob": 0.75,
+      "marginalia": true,
+      "story_complete_runs": 10000,
+      "blocked_story_runs": 0,
+      "negative_balance_events": 0,
+      "all_purchases_possible_runs": 9977,
+      "final_balance": {
+        "mean": 62.64,
+        "median": 60.0,
+        "p10": 30,
+        "p90": 90,
+        "min": 0,
+        "max": 140
+      },
+      "minimum_balance_ever": 0,
+      "avg_earned": 1742.32,
+      "avg_spent": 1679.68,
+      "avg_restorations_owned": 12.0,
+      "avg_tool_finishes_owned": 10.0,
+      "avg_marginalia_done": 4
+    },
+    {
+      "cohort": "Completionist",
+      "runs": 10000,
+      "echo_prob": 1.0,
+      "marginalia": true,
+      "story_complete_runs": 10000,
+      "blocked_story_runs": 0,
+      "negative_balance_events": 0,
+      "all_purchases_possible_runs": 10000,
+      "final_balance": {
+        "mean": 130,
+        "median": 130.0,
+        "p10": 130,
+        "p90": 130,
+        "min": 130,
+        "max": 130
+      },
+      "minimum_balance_ever": 0,
+      "avg_earned": 1810,
+      "avg_spent": 1680,
+      "avg_restorations_owned": 12,
+      "avg_tool_finishes_owned": 10,
+      "avg_marginalia_done": 4
+    }
+  ]
+}

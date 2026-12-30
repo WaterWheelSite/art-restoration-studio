@@ -1,0 +1,147 @@
+Art Restoration Studio — host package validation
+Date: 2026-12-30
+Scope: design-data, docs, prompt coverage, register consistency, canonical replay, economy simulation, contrast. NOT a Unity runtime/build/playtest test.
+
+PASS required file GAME-DESIGN.md
+PASS required file PROGRESS.md
+PASS required file profile.md
+PASS required file module-activation.md
+PASS required file reuse-register.csv
+PASS required file mechanics.md
+PASS required file reward-map.md
+PASS required file ethics-audit.md
+PASS required file test-notes.md
+PASS required file screens-and-ui.md
+PASS required file levels.md
+PASS required file narrative.md
+PASS required file economy.md
+PASS required file art-assets.md
+PASS required file animation-audio.md
+PASS required file technical-plan.md
+PASS required file accessibility-localization.md
+PASS required file release-legal.md
+PASS required file asset-engine.md
+PASS required file deliverable-manifest.md
+PASS required file registers/requirements.md
+PASS required file registers/id-registry.md
+PASS required file registers/assumptions.md
+PASS required file registers/decision-log.md
+PASS required file registers/open-questions.md
+PASS required file registers/risk-register.md
+PASS required file registers/policy-register.md
+PASS required file registers/traceability.csv
+PASS required file data/paintings.json
+PASS required file data/asset-register.csv
+PASS required file data/economy-sim-results.json
+PASS required file data/contrast-results.json
+PASS inactive module has no empty file: simulation.md
+PASS inactive module has no empty file: ai-procedural.md
+PASS inactive module has no empty file: monetization.md
+PASS inactive module has no empty file: retention.md
+PASS inactive module has no empty file: analytics-privacy.md
+PASS no TBD/TODO/FIXME/etc./and so on placeholders in docs
+PASS 28 paintings total
+PASS 24 story paintings
+PASS 4 Marginalia
+PASS 148 story bays
+PASS 24 Marginalia bays
+PASS 8 fully specified samples
+PASS sample LVL-01-01 site count
+PASS sample LVL-01-02 site count
+PASS sample LVL-01-04 site count
+PASS sample LVL-02-01 site count
+PASS sample LVL-02-06 site count
+PASS sample LVL-03-01 site count
+PASS sample LVL-03-04 site count
+PASS sample LVL-04-06 site count
+PASS paintings.json schema_version 1
+PASS paintings.json 28 paintings
+PASS paintings.json 7 hues / 6 pigments / 3 tones
+PASS canonical replay 8/8 PASS
+PASS visual prompt rows 200
+PASS SFX variant prompt rows 78
+PASS music prompt rows 15
+PASS source-only rows 100
+PASS 293 generated prompts total
+PASS unique generated output IDs
+PASS prompt summary total 293
+PASS coverage PASS zero missing
+PASS no TEMP-ASSET placeholder IDs in asset-engine
+PASS no TEMP-ASSET in asset register
+PASS asset register 165 rows
+PASS asset register unique IDs
+PASS spec visual outputs 200
+PASS spec base AST 152
+PASS spec animations 88
+PASS spec SFX 40 bases / 78 outputs
+PASS spec music 8 families / 15 outputs
+PASS spec haptics 8
+PASS asset-engine music summary mentions 15
+PASS 40 requirements
+PASS test cases 107
+PASS unique test IDs
+PASS 61 story beats
+PASS every story beat max 2 lines, skippable
+PASS 30 ASM rows
+PASS 21 DEC rows
+PASS 13 OQ rows
+PASS 14 RSK rows
+PASS 9 POL rows
+PASS 24 reuse register rows
+PASS reuse statuses valid
+PASS every NEW reuse row gives rationale
+PASS traceability >= 650 rows
+PASS traceability rows complete
+PASS every requirement has traceability row
+PASS traceability REQ/SYS/TC references resolve
+PASS document references resolve for REQ
+PASS document references resolve for SCR
+PASS document references resolve for TC
+PASS document references resolve for LVL
+PASS document references resolve for ANM
+PASS document references resolve for SFX
+PASS document references resolve for MUS
+PASS document references resolve for HAP
+PASS document references resolve for AST
+PASS contrast 27 pairs / 0 fails
+PASS economy meta PASS
+PASS economy 3 cohorts x 10000
+PASS economy 0 blocked / 0 negative
+PASS economy ledger max 1810 / sinks 1680
+PASS completionist surplus 130
+PASS ethics rows 76 all PASS
+PASS EQ-01 covered
+PASS EQ-02 covered
+PASS EQ-03 covered
+PASS EQ-04 covered
+PASS EQ-05 covered
+PASS EQ-06 covered
+PASS EQ-07 covered
+PASS EQ-08 covered
+PASS EQ-09 covered
+PASS EQ-10 covered
+PASS EQ-11 covered
+PASS EQ-12 covered
+PASS EQ-13 covered
+PASS EQ-14 covered
+PASS EQ-15 covered
+PASS EQ-16 covered
+PASS EQ-17 covered
+PASS EQ-18 covered
+PASS EQ-19 covered
+PASS EQ-20 covered
+PASS EQ-21 covered
+PASS manifest rows >= 30
+PASS manifest statuses Written or N/A
+PASS manifest no Planned
+PASS test-notes.md records Gate 4 HOLD
+PASS test-notes.md records Gate 6 HOLD
+PASS GAME-DESIGN.md records Gate 4 HOLD
+PASS GAME-DESIGN.md records Gate 6 HOLD
+PASS PROGRESS.md records Gate 4 HOLD
+PASS PROGRESS.md records Gate 6 HOLD
+PASS narrative 61 beats referenced in GAME-DESIGN
+
+CHECKS: 139; PASSED: 139; FAILED: 0
+RESULT: PASS
+Traceability rows: 689; test cases: 107; requirements: 40; generated prompts: 293; source-only rows: 100

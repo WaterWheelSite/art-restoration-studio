@@ -1,0 +1,10 @@
+PASS LVL-01-01 Harbor at Low Tide — 3 bays restored; painting Awakened
+PASS LVL-01-02 The Unfinished Portrait — 4 bays restored; painting Awakened
+PASS LVL-01-04 The City That Went Quiet — 5 bays restored; painting Awakened
+PASS LVL-02-01 Orchard in First Frost — 5 bays restored; painting Awakened
+PASS LVL-02-06 The Colourless at the Window — 6 bays restored; painting Awakened
+PASS LVL-03-01 The Wedding That Was Never Painted — 6 bays restored; painting Awakened
+PASS LVL-03-04 The Keeper's Apprentice — 7 bays restored; painting Awakened
+PASS LVL-04-06 Elio, Age Seven — 9 bays restored; painting Awakened
+Sample paintings replayed: 8/8
+Non-sample high-level paintings awaiting production site authoring: 20 (expected 20; build validator rejects until authored)

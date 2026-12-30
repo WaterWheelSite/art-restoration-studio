@@ -1,0 +1,251 @@
+{
+  "standard": "WCAG 2.2 AA contrast ratios",
+  "formula": "relative luminance per WCAG 2.x",
+  "checked_pairs": 27,
+  "fails": 0,
+  "rows": [
+    {
+      "pair": "text_primary on surface",
+      "fg": "#1E2733",
+      "bg": "#F7EEDF",
+      "use": "body text on surface",
+      "ratio": 13.1,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "text_primary on parchment",
+      "fg": "#1E2733",
+      "bg": "#F3E7D3",
+      "use": "body text on parchment",
+      "ratio": 12.33,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "text_secondary on surface",
+      "fg": "#4F5D6C",
+      "bg": "#F7EEDF",
+      "use": "secondary text on surface",
+      "ratio": 5.86,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "text_secondary on parchment",
+      "fg": "#4F5D6C",
+      "bg": "#F3E7D3",
+      "use": "secondary text on parchment",
+      "ratio": 5.52,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "ink on amber",
+      "fg": "#1C2430",
+      "bg": "#D99B3D",
+      "use": "primary button label on amber",
+      "ratio": 6.48,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "button_pressed_text on amber_pressed",
+      "fg": "#10151C",
+      "bg": "#B77B28",
+      "use": "primary button pressed label",
+      "ratio": 5.13,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "disabled_text on disabled_surface",
+      "fg": "#4F5359",
+      "bg": "#D8CDBD",
+      "use": "disabled button label",
+      "ratio": 4.93,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "disabled_text on surface",
+      "fg": "#4F5359",
+      "bg": "#F7EEDF",
+      "use": "disabled text on surface",
+      "ratio": 6.72,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "surface on bg_deep",
+      "fg": "#F7EEDF",
+      "bg": "#16202B",
+      "use": "cream text on deep HUD background",
+      "ratio": 14.31,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "surface on bg_mid",
+      "fg": "#F7EEDF",
+      "bg": "#243545",
+      "use": "cream text on mid background",
+      "ratio": 10.93,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "white_cream on teal",
+      "fg": "#FFF8EC",
+      "bg": "#2C7A78",
+      "use": "cream text on teal button/chip",
+      "ratio": 4.78,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "white_cream on teal_dark",
+      "fg": "#FFF8EC",
+      "bg": "#1F5B5A",
+      "use": "cream text on dark teal",
+      "ratio": 7.36,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "teal_dark on surface",
+      "fg": "#1F5B5A",
+      "bg": "#F7EEDF",
+      "use": "teal label text on surface",
+      "ratio": 6.75,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "error on surface",
+      "fg": "#A63A4E",
+      "bg": "#F7EEDF",
+      "use": "error text on surface",
+      "ratio": 5.47,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "warning on surface",
+      "fg": "#7A4E0F",
+      "bg": "#F7EEDF",
+      "use": "warning text on surface",
+      "ratio": 6.24,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "success on surface",
+      "fg": "#2F6B3A",
+      "bg": "#F7EEDF",
+      "use": "success text on surface",
+      "ratio": 5.56,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "focus on surface",
+      "fg": "#2F7FD1",
+      "bg": "#F7EEDF",
+      "use": "focus ring on surface (UI 3:1)",
+      "ratio": 3.59,
+      "threshold": 3.0,
+      "result": "PASS"
+    },
+    {
+      "pair": "focus on bg_deep",
+      "fg": "#2F7FD1",
+      "bg": "#16202B",
+      "use": "focus ring on deep background (UI 3:1)",
+      "ratio": 3.98,
+      "threshold": 3.0,
+      "result": "PASS"
+    },
+    {
+      "pair": "ink on surface",
+      "fg": "#1C2430",
+      "bg": "#F7EEDF",
+      "use": "ink outline/text on surface",
+      "ratio": 13.57,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "ink on sun",
+      "fg": "#1C2430",
+      "bg": "#E3A72F",
+      "use": "ink symbol on Sun hue (light hue)",
+      "ratio": 7.32,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "ink on amber",
+      "fg": "#1C2430",
+      "bg": "#D99B3D",
+      "use": "ink symbol on Amber",
+      "ratio": 6.48,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "surface on rose",
+      "fg": "#F7EEDF",
+      "bg": "#B63F5C",
+      "use": "cream symbol on Rose hue (dark hue)",
+      "ratio": 4.73,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "surface on violet",
+      "fg": "#F7EEDF",
+      "bg": "#7656A6",
+      "use": "cream symbol on Violet hue (dark hue)",
+      "ratio": 5.0,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "surface on dusk",
+      "fg": "#F7EEDF",
+      "bg": "#3A4668",
+      "use": "cream symbol on Dusk hue (dark hue)",
+      "ratio": 8.09,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "surface on tide",
+      "fg": "#F7EEDF",
+      "bg": "#2670A3",
+      "use": "cream symbol on Tide hue (dark hue)",
+      "ratio": 4.65,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "ink on leaf",
+      "fg": "#1C2430",
+      "bg": "#5E9B52",
+      "use": "ink symbol on Leaf hue",
+      "ratio": 4.68,
+      "threshold": 4.5,
+      "result": "PASS"
+    },
+    {
+      "pair": "surface on hearth",
+      "fg": "#F7EEDF",
+      "bg": "#8F603E",
+      "use": "cream symbol on Hearth hue (dark hue)",
+      "ratio": 4.67,
+      "threshold": 4.5,
+      "result": "PASS"
+    }
+  ]
+}
