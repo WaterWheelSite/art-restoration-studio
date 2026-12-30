@@ -26,7 +26,7 @@ These are **design-package checks**, not Unity runtime, feel, performance or pla
 
 | Check | Command | Result | Evidence file |
 |---|---|---|---|
-| Package consistency validator | `python tools/validate_package.py` | **See `tools/validation_result.txt`** (expected PASS after final rebuild) | `tools/validation_result.txt` |
+| Package consistency validator | `python tools/validate_package.py` | **PASS — 139/139 checks, 0 failures** (host design-data checks only; not Unity runtime) | `tools/validation_result.txt` |
 | Canonical sample replay | `python tools/replay_paintings.py` | **PASS — 8/8 sample paintings COMPLETE**; 20 non-sample high-level paintings await production bay authoring | `tools/replay_result.txt` |
 | Economy simulator | `python tools/simulate_economy.py` | **PASS — 10,000 runs × 3 cohorts**; 0 blocked story runs, 0 negative balances; Completionist final balance 130 | `data/economy-sim-results.json`, `tools/economy_sim_results.json` |
 | Contrast measurement | `python tools/check_contrast.py` | **PASS — 27 pairs, 0 FAIL** (lowest text 4.65:1, focus ring 3.59:1) | `data/contrast-results.json` |
